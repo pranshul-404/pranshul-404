@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I am a B.Tech Computer Science & Engineering stude
 - 🎓 Studying Computer Science & Engineering.
 - 🛡️ Exploring the world of **Cybersecurity** while building a strong foundation in core CS concepts.
 - 🐛 My code compiles on the first try (Error 404: Truth not found).
-- ⚡ **Fun fact:** When I am not staring at a terminal, you can usually find me tweaking Minecraft mods for peak PvP performance, testing out a new racket on the badminton court, or chasing hypertrophy at the gym.
+- ⚡ **Fun fact:** When I am not staring at a terminal, you can usually find me bingeing romcom anime, reading manga, testing out a new racket on the badminton court, or chasing hypertrophy at the gym.
 
 ## 🛠️ Tech Stack
 **Languages:** 
