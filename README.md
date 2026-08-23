@@ -15,6 +15,3 @@ C | C++ | Python
 
 **Tools & OS:** 
 VS Code | Git | Windows
-
-## 📈 GitHub Stats
-![Pranshul's GitHub stats](https://github-readme-stats.vercel.app/api?username=pranshul-404&show_icons=true&theme=tokyonight)
